@@ -1,6 +1,11 @@
 <div align="center">
   <h1 style="color: #FFBF00;">Rithin K R</h1>
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFBF00;FF007F;00E5FF;39FF14&center=true&vCenter=true&width=500&lines=Building+systems+that+work+hard.;Full-Stack+Engineer;Local+AI+Integration;Java+%7C+TypeScript+%7C+Python&v=2" alt="Typing SVG" />
+</div>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFBF00;FF007F;00E5FF;39FF14&center=true&vCenter=true&width=500&lines=Building+systems+that+work+hard.;Full-Stack+Engineer;Local+AI+Integration;Java+%7C+TypeScript+%7C+Python&v=3)](https://git.io/typing-svg)
+
 </div>
 
 ---
