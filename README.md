@@ -1,10 +1,10 @@
 <div align="center">
-  <h1 style="color: #FFBF00;">Rithin K R</h1>
+  <h1 style="color: #00E5FF;">Rithin K R</h1>
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFBF00;FF007F;00E5FF;39FF14&center=true&vCenter=true&width=500&lines=Building+systems+that+work+hard.;Full-Stack+Engineer;Local+AI+Integration;Java+%7C+TypeScript+%7C+Python&v=3)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF;8A2BE2;FF007F;39FF14&center=true&vCenter=true&width=500&lines=Building+systems+that+work+hard.;Full-Stack+Engineer;Local+AI+Integration;Java+%7C+TypeScript+%7C+Python&v=3)](https://git.io/typing-svg)
 
 </div>
 
@@ -31,7 +31,7 @@ I am a Computer Science and Engineering student focused on building highly funct
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rithinkr125-hash&show_icons=true&title_color=FFBF00&icon_color=FFBF00&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=0" alt="Rithin's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rithinkr125-hash&show_icons=true&title_color=00E5FF&icon_color=00E5FF&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=0" alt="Rithin's GitHub Stats" />
 </div>
 
 ---
