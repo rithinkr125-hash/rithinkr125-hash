@@ -42,6 +42,9 @@ I'm a Computer Science and Engineering student who enjoys turning ideas into wor
 - **[Vault.OS — Legacy Vault](https://github.com/rithinkr125-hash/legacy-vault)** · **[Live demo](https://legacy-vault-mauve.vercel.app)** — React front-end prototype of a digital legacy vault with heartbeat countdown, shard management, delegate management and an audit terminal. UI prototype only — all state is in-memory.  
   `React` · `Vite` · `Tailwind CSS`
 
+- **[AI Tutor — Personalized Learning](https://github.com/rithinkr125-hash/ai-tutor)** · **[Live demo](https://rithinkr125-hash.github.io/ai-tutor/)** — Single-page offline-first study app with adaptive quizzes, built-in tutor explanations, chat history, progress tracking and a responsive light/dark UI. Accounts and progress stay in browser localStorage (demo only).  
+  `HTML` · `CSS` · `JavaScript` · `localStorage`
+
 ## More projects
 
 | Project | Description | Stack |
