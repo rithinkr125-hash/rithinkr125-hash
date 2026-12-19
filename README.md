@@ -1,58 +1,61 @@
 <div align="center">
-  <h1 style="color: #00E5FF;">Rithin K R</h1>
-</div>
 
-<div align="center">
+# Rithin K R
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Building+systems+that+work+hard.)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=Full-Stack+Engineer)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF007F&center=true&vCenter=true&width=500&lines=Local+AI+Integration)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=39FF14&center=true&vCenter=true&width=500&lines=Java+%7C+TypeScript+%7C+Python)](https://git.io/typing-svg)
+**B.Tech CSE Student · Full-Stack Developer · Offline AI & Computer Vision**
 
----
+Hyderabad, India · [Email](mailto:rithinkr125@gmail.com) · [GitHub](https://github.com/rithinkr125-hash)
 
-### 🚧 About Me
-I am a Computer Science and Engineering student focused on building highly functional, modern web applications and robust system architectures. I enjoy taking complex algorithmic problems and turning them into scalable, user-centric solutions. 
-
-* 🔭 **Currently Building:** Expanding expertise in data persistence, local offline AI integration, and robust backend systems.
-* ⚙️ **Design Philosophy:** High-contrast, functional aesthetics that prioritize clarity and performance over clutter.
-* 📐 **Interests:** System modeling (UML), modern frontend architectures, and data analysis.
-
----
-
-### 🛠️ Technical Arsenal
-
-* **Languages:** Java (OOP, JDBC), Python 3, TypeScript, JavaScript, SQL
-* **Frontend:** React.js, Vite, Tailwind CSS, HTML5
-* **Backend & Systems:** Spring Boot, REST APIs, Node.js, Electron
-* **Data & AI:** MySQL, MongoDB, ONNX Runtime Web, Local AI Models
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rithinkr125-hash&show_icons=true&title_color=00E5FF&icon_color=00E5FF&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=0" alt="Rithin's GitHub Stats" />
 </div>
 
 ---
 
-### 🏗️ Featured Projects & Experience
+## About
 
-* **[DRDO-Speech-System]**  
-  An intranet-bound desktop application utilizing a local Whisper AI model (ONNX Runtime) for secure, offline audio transcription. Built with React, TypeScript, Spring Boot, and Electron.
+I'm a Computer Science and Engineering student who enjoys turning ideas into working software — from full-stack web applications with Java, Spring Boot and React to Python tools for computer vision and local AI.
 
-* **[SkillPulse]**  
-  A technical "Proof of Work" recruitment platform designed to flip the traditional hiring model on its head by showcasing practical skills over static resumes.
+- **Focus areas:** full-stack development, backend systems, offline AI and computer vision
+- **Currently:** polishing project documentation, demos and tests for my portfolio
+- **Open to:** software engineering internships and entry-level full-stack, backend or AI-application roles
 
-* **[Time-Leak]**  
-  A productivity analytics tool for tracking screen time, visualizing digital consumption inefficiencies, and providing actionable insights.
+## Tech stack
 
-* **[Mindful-Input-Journal]**  
-  A web application utilizing browser-based data persistence to help manage human-technology interaction by allowing users to log thoughts securely.
+| Area | Tools I use |
+| --- | --- |
+| Languages | Java, Python, TypeScript, JavaScript, SQL |
+| Frontend | React, Vite, Tailwind CSS, HTML5, CSS3 |
+| Backend & data | Spring Boot, REST APIs, Node.js, MySQL, MongoDB |
+| AI & computer vision | Whisper, ONNX Runtime Web, YOLOv8, ByteTrack |
+| Tooling | Git, GitHub, Electron |
 
----
+## Featured projects
+
+- **[Speech Recognition & Audio Transcription System](https://github.com/rithinkr125-hash/Speech-Recognition-Audio-Transcription-System)** — Offline audio-to-text application with a React + TypeScript frontend, Spring Boot + MongoDB backend and Whisper speech recognition running locally in the browser.  
+  `React` · `TypeScript` · `Spring Boot` · `MongoDB` · `Whisper`
+
+- **[YOLOv8 Object Tracking Toolkit](https://github.com/rithinkr125-hash/object-tracking)** — Python toolkit for real-time object detection and tracking with YOLOv8 and ByteTrack, including abandoned-object detection, line-zone monitoring and a Flask dashboard for detection logs.  
+  `Python` · `YOLOv8` · `ByteTrack` · `Flask`
+
+- **[DentaCore Systems](https://github.com/rithinkr125-hash/dentacore-systems)** — Dental clinic demo website with an online booking flow and an admin dashboard for searching, filtering, updating and exporting appointments as CSV. Data is stored in browser localStorage in demo mode.  
+  `HTML` · `CSS` · `JavaScript` · `localStorage`
+
+- **[Vault.OS — Legacy Vault](https://github.com/rithinkr125-hash/legacy-vault)** · **[Live demo](https://legacy-vault-mauve.vercel.app)** — React front-end prototype of a digital legacy vault with heartbeat countdown, shard management, delegate management and an audit terminal. UI prototype only — all state is in-memory.  
+  `React` · `Vite` · `Tailwind CSS`
+
+## More projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [DineSphere](https://github.com/rithinkr125-hash/dinesphere) | Single-page restaurant landing page with hero, menu, gallery and contact sections. Sample content only. | HTML, CSS, JavaScript |
+| [FocusFlow](https://github.com/rithinkr125-hash/focusflow) | Concept landing page for a phone screen-time timer and app blocker. | HTML, CSS, JavaScript |
+| [Time Leak](https://github.com/rithinkr125-hash/time-leak) | Dashboard prototype that visualises time lost to distracting sites. UI prototype — stats API not implemented yet. | HTML, CSS, JavaScript, Node.js |
+
+## Contact
+
+I'm open to software engineering internships and entry-level opportunities. The best way to reach me is by [email](mailto:rithinkr125@gmail.com).
 
 <div align="center">
-  <p><i>Building systems that work hard so you don't have to.</i></p>
+
+*Building systems that work hard so you don't have to.*
+
 </div>
